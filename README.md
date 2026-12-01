@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./assets/profile-banner.jpg" alt="Cloud and coding illustration" width="100%" />
+  <img src="./assets/city-view.webp" alt="City view banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm William Cheng</h1>
-<h3 align="center">A final-year Computer Science student and Solution Architect Intern from Malaysia!</h3>
+<h3 align="center">Computer Science student and Solution Architect Intern from Malaysia!</h3>
 
 - I'm currently working on cloud architecture, technical presales and hands-on PoCs.
 - I'm currently teaching cloud workshop in Google Developer Student Group.
-- I'm currently learning cloud networking, security and AI systems.
+- I'm currently learning S3 Security.
 - I enjoy building things and figuring out why they don't work.
 
 ### Connect with me
