@@ -6,7 +6,7 @@ Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/williamkarmeng/)
 
 ## About Me
 
-I'm a final-year Computer Science ,currently working as Solution Architect Intern.
+final-year Computer Science ,currently working as Solution Architect Intern.
 
 I love to code, designing and building solutions across AWS and Google Cloud. 
 
