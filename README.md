@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/city-view.webp" alt="City view banner" width="100%" />
+  <img src="peter-thomas-jR4Mv-DHPiA-unsplash.jpg" alt="City view banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm William Cheng</h1>
