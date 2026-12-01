@@ -1,4 +1,4 @@
-# Hi, I'm William Cheng
+# Hi, I'm William Cheng Kar Meng
 
 Solution Architect Intern @ CloudMile | Cloud & AI
 
@@ -14,7 +14,6 @@ With a background in software engineering and an interest in cloud architecture,
 
 - Cloud architecture and infrastructure
 - Cloud networking, security and IAM
-- Enterprise API management
 - Generative AI and agentic systems
 
 ## Technical Stack
