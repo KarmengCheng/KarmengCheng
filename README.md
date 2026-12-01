@@ -1,26 +1,18 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/3o7abtn7Du33FF7Cgw/giphy.gif" alt="Cat furiously typing on a keyboard" width="480" />
+  <img src="./assets/profile-banner.jpg" alt="Cloud and coding illustration" width="100%" />
 </p>
 
-## 👋 Hi, I'm William Cheng Kar Meng
+<h1 align="center">Hi 👋, I'm William Cheng</h1>
+<h3 align="center">A final-year Computer Science student and Solution Architect Intern from Malaysia!</h3>
 
-Cloud & AI
+- I'm currently working on cloud architecture, technical presales and hands-on PoCs.
+- I'm currently learning cloud networking, security and AI systems.
+- I enjoy building things and figuring out why they don't work.
 
-Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/williamkarmeng/) | [Email](mailto:williamkarmeng@gmail.com)
+### Connect with me
 
-## About Me
-
-I'm a final-year Computer Science student, currently working as a Solution Architect Intern.
-
-I love coding, designing and building solutions across AWS and Google Cloud.
-
-Powered by coffee, curiosity and the occasional AccessDenied error.
-
-## Current Focus
-
-- Cloud architecture and infrastructure
-- Cloud networking, security and IAM
-- Generative AI and agentic systems
+<a href="https://www.linkedin.com/in/williamkarmeng/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+[Email](mailto:williamkarmeng@gmail.com)
 
 ## Technical Stack
 
