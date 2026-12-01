@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm William Cheng</h1>
-<h3 align="center">A passionate Computer Science student!</h3>
+<h3 align="center">A passionate Computer Science student from Malaysia!</h3>
 
 - I'm currently working on cloud architecture, technical presales and hands-on PoCs.
 - I'm currently teaching cloud workshop in Google Developer Student Group.
