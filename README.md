@@ -30,24 +30,8 @@
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,git,gitlab" alt="PostgreSQL, MySQL, Firebase, Git, GitLab" /> <img src="https://cdn.simpleicons.org/datadog/632CA6" alt="Datadog" width="42" height="42" />
 
-## Experience
 
-### CloudMile
-Solution Architect Intern | Oct 2026 to Present
-
-Cloud solution architecture, technical presales and customer-facing proofs of concept across AWS and Google Cloud.
-
-### Hilti
-Software Engineering Intern | Jan 2026 to May 2026
-
-Backend development, enterprise API integrations and production application observability.
-
-### Google Developer Groups on Campus, APU
-Cloud Lead | Nov 2025 to Present
-
-Technical workshops and community learning around cloud computing and AI.
-
-## Selected Projects
+## Projects
 
 ### MySelamat
 AI Disaster Response Platform
