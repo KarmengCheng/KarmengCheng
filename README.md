@@ -6,9 +6,9 @@ Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/williamkarmeng/)
 
 ## About Me
 
-I'm a final-year Computer Science student at Asia Pacific University, currently working as a Solution Architect Intern at CloudMile.
+I'm a final-year Computer Science ,currently working as Solution Architect Intern.
 
-With a background in software engineering and an interest in cloud architecture, I enjoy designing and building solutions across AWS and Google Cloud.
+I love to code, designing and building solutions across AWS and Google Cloud. 
 
 ## Current Focus
 
