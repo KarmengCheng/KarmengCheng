@@ -62,8 +62,3 @@ AI Plant Disease Diagnosis
 A machine learning application capable of identifying over 50 plant diseases.
 
 Google Cloud · Vertex AI · Next.js · Firebase
-
-## Education
-
-### Asia Pacific University
-BSc (Hons) Computer Science (Data Analytics) | 2024 to 2027
