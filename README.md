@@ -1,4 +1,8 @@
-## William Cheng Kar Meng
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7abtn7Du33FF7Cgw/giphy.gif" alt="Cat furiously typing on a keyboard" width="480" />
+</p>
+
+## 👋 Hi, I'm William Cheng Kar Meng
 
 Cloud & AI
 
@@ -6,9 +10,11 @@ Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/williamkarmeng/)
 
 ## About Me
 
-final-year Computer Science ,currently working as Solution Architect Intern.
+I'm a final-year Computer Science student, currently working as a Solution Architect Intern.
 
-I love to code, designing and building solutions across AWS and Google Cloud. 
+I love coding, designing and building solutions across AWS and Google Cloud.
+
+Powered by coffee, curiosity and the occasional AccessDenied error.
 
 ## Current Focus
 
