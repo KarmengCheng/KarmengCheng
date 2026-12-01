@@ -11,8 +11,10 @@
 
 ### Connect with me
 
-<a href="https://www.linkedin.com/in/williamkarmeng/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-[Email](mailto:williamkarmeng@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/williamkarmeng/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="44" height="44" /></a>
+  <a href="mailto:williamkarmeng@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="44" height="44" /></a>
+</p>
 
 ## Technical Stack
 
