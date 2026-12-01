@@ -1,6 +1,6 @@
-# Hi, I'm William Cheng Kar Meng
+William Cheng Kar Meng
 
-Solution Architect Intern @ CloudMile | Cloud & AI
+Cloud & AI
 
 Kuala Lumpur, Malaysia | [LinkedIn](https://www.linkedin.com/in/williamkarmeng/) | [Email](mailto:williamkarmeng@gmail.com)
 
