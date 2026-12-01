@@ -6,6 +6,7 @@
 <h3 align="center">A final-year Computer Science student and Solution Architect Intern from Malaysia!</h3>
 
 - I'm currently working on cloud architecture, technical presales and hands-on PoCs.
+- I'm currently teaching cloud workshop in Google Developer Student Group.
 - I'm currently learning cloud networking, security and AI systems.
 - I enjoy building things and figuring out why they don't work.
 
