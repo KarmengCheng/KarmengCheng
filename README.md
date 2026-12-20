@@ -7,7 +7,7 @@
 
 - I'm currently working on cloud architecture, technical presales and hands-on PoCs.
 - I'm currently teaching cloud workshop in Google Developer Student Group.
-- I'm currently learning S3 Security.
+- I'm currently learning networking
 - I enjoy building things and figuring out why they don't work.
 
 ### Connect with me
